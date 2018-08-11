@@ -1,6 +1,4 @@
 <div id="featured-content" class="grid col-460">
-<h1 class="featured-title">WordShell</h1>
-
 <p>WordPress from the command-line (Linux, Mac, Windows, BSD, Solaris, etc.)<br />Don't log in to the dashboard on 20 sites one after the other; just type one command.<br />Automate everything and use many bonus tools (e.g. automated backups, maintaining custom patches and version control). This is the time-and-money saver that WP admins have been waiting for.</p>
 </div>
 <div id="featured-image" class="grid col-460 fit">
