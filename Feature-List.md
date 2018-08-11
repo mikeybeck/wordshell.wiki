@@ -1,5 +1,5 @@
 <div id="featured-content" class="grid col-460">
-<p>WordShell is a command-line tool for operating on WordPress sites. Our aim is to do everything. For now, it majors on plugins, themes and core. You can save&nbsp;<strong>huge</strong>amounts of time by automating your plugin/theme management. Skip to:&nbsp;<a href="https://web.archive.org/web/20160812194148/http://wordshell.net:80/feature-list/#general">General Advantages</a>&nbsp;|&nbsp;<a href="https://web.archive.org/web/20160812194148/http://wordshell.net:80/feature-list/#features">Features</a>&nbsp;|&nbsp;<a href="https://web.archive.org/web/20160812194148/http://wordshell.net:80/feature-list/#examples">Example Commands</a>&nbsp;|&nbsp;<a href="https://web.archive.org/web/20160812194148/http://wordshell.net:80/feature-list/#comp">The Competition</a></p>
+<p>WordShell is a command-line tool for operating on WordPress sites. Our aim is to do everything. For now, it majors on plugins, themes and core. You can save&nbsp;<strong>huge</strong>amounts of time by automating your plugin/theme management.</p>
 <h2>General advantages</h2>
 <ul>
 <li><strong>Save time and money:</strong>&nbsp;type one command (e.g. update every plugin on a site, or update a certain plugin on every site). Don&rsquo;t wait for web pages to load. Manage&nbsp;<em>all</em>&nbsp;your WP websites from one location.</li>
@@ -8,7 +8,6 @@
 <li><strong>Reliable</strong>: WordShell performs lots of sanity checks automatically, and after upgrading it saves your previous version for rolling back.</li>
 </ul>
 <h2>Features</h2>
-<p>In future, if revenues are sufficient,&nbsp;<a title="Future features" href="https://web.archive.org/web/20160812194148/http://wordshell.net/?page_id=59">we will be adding many, many more features</a>.</p>
 <ul>
 <li><strong>Full plugin management</strong>
 <ul>
